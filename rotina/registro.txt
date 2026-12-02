@@ -47,3 +47,4 @@
 2026-11-29 · publicado tempo-da-primeira-resposta-ao-lead · método (sem gancho de notícia; sem fatos externos; busca de notícia não feita, método é a opção normal)
 2026-11-30 · publicado reuniao-com-cliente-o-que-foi-combinado · método (sem gancho de notícia)
 2026-12-01 · publicado grupo-de-whatsapp-com-o-cliente · método (sem gancho de notícia; sem fatos externos; busca de notícia não feita, método é a opção normal)
+2026-12-02 · publicado mensagem-pronta-no-whatsapp · método (sem gancho de notícia; sem fatos externos; busca de notícia não feita, método é a opção normal)
