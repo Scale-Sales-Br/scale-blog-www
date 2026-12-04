@@ -49,3 +49,4 @@
 2026-12-01 · publicado grupo-de-whatsapp-com-o-cliente · método (sem gancho de notícia; sem fatos externos; busca de notícia não feita, método é a opção normal)
 2026-12-02 · publicado mensagem-pronta-no-whatsapp · método (sem gancho de notícia; sem fatos externos; busca de notícia não feita, método é a opção normal)
 2026-12-03 · publicado cliente-pequeno-que-consome-o-vendedor · método (sem gancho de notícia; sem fatos externos; busca de notícia não feita, método é a opção normal)
+2026-12-04 · publicado preco-passado-em-versoes-diferentes · método (sem gancho de notícia)
