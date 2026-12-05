@@ -17,7 +17,7 @@ comercial da notícia. O carrossel é redistribuição, não conteúdo novo.
 - Entrada: o mesmo `fonte/AAAA-MM-DD-slug.md` que gerou o artigo.
 - Estrutura dos cartões: 1 gancho com o fato · 2 o número principal, com a
   ressalva de quem o declarou · 3 a 6 a leitura da Scale, uma ideia por cartão ·
-  penúltimo com os passos práticos · último com o convite ao diagnóstico gratuito.
+  penúltimo com os passos práticos · último com o convite ao Raio-X da empresa (scalesales.com.br/raio-x).
 - Saída: PNG 1080×1350 por cartão, em `social/<slug>/`, mais a legenda em
   `social/<slug>/legenda.txt` com os primeiros 125 caracteres resolvendo sozinhos.
 - Técnica: renderizar HTML com Playwright e capturar cada cartão, reaproveitando
