@@ -32,7 +32,7 @@ FONTE = os.path.join(AQUI, "fonte")
 SITE  = "https://scalesales.com.br"
 BASE  = "/blog"            # onde o blog mora no servidor
 ASSET = "/novo"            # onde moram as imagens do site
-DIAG  = "https://scalesales.com.br/leadflow/diagnostico-scale-v2/"
+DIAG  = "https://scalesales.com.br/raio-x/"
 
 MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho",
          "agosto","setembro","outubro","novembro","dezembro"]
@@ -178,7 +178,7 @@ def minutos(txt):
 # ---------------------------------------------------------------- gabarito
 TOPO = '''<div class="topo"><div class="w topo__i">
   <a href="{site}/"><img src="{a}/img/logo-footer.png" alt="Scale Sales" width="150" height="44" class="marca"></a>
-  <a class="topo__c" href="{diag}">Diagn&oacute;stico gratuito</a>
+  <a class="topo__c" href="{diag}">Fazer o Raio-X</a>
 </div></div>'''
 
 RODAPE = '''<footer class="rodape"><div class="w rodape__i">
@@ -189,9 +189,9 @@ RODAPE = '''<footer class="rodape"><div class="w rodape__i">
 CONVITE = '''<div class="cx">
   <div>
     <h2>Descubra onde o seu dinheiro est&aacute; vazando.</h2>
-    <p>Diagn&oacute;stico gratuito da sua opera&ccedil;&atilde;o comercial. Sem apresenta&ccedil;&atilde;o de produto.</p>
+    <p>Fa&ccedil;a o Raio-X da sua empresa: em 2 minutos, s&oacute; com bot&otilde;es, voc&ecirc; v&ecirc; onde ela perde tempo e venda, e quanto a IA pode devolver.</p>
   </div>
-  <a class="cta" href="{diag}">Quero o diagn&oacute;stico gratuito <i>&#8599;</i></a>
+  <a class="cta" href="{diag}">Fa&ccedil;a o Raio-X da sua empresa <i>&#8599;</i></a>
 </div>'''
 
 PAGINA = '''<!doctype html>
