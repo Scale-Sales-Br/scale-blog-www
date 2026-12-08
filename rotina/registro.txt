@@ -53,3 +53,4 @@
 2026-12-05 · publicado por-que-o-cliente-comprou · método (sem gancho de notícia; sem fatos externos; busca de notícia não feita, método é a opção normal)
 2026-12-06 · publicado conversas-abertas-antes-do-fim-do-ano · método (sem gancho de notícia; sem fatos externos; busca de notícia não feita, método é a opção normal)
 2026-12-07 · publicado balanco-comercial-do-ano-em-uma-tarde · caminho: método (sem notícia verificada; sem fatos externos). Site não conferido (proxy bloqueia).
+2026-12-08 · publicado meta-do-proximo-ano-sem-chute · caminho: método (sem gancho de notícia; sem fatos externos; números do texto são ilustração declarada). Site não conferido (proxy bloqueia).
