@@ -17,7 +17,7 @@ const path = require('path');
 const { chromium } = require('playwright');
 
 const AQUI = __dirname;
-const DIAG = 'scalesales.com.br';
+const DIAG = 'scalesales.com.br/raio-x';
 
 function lerMeta(arq) {
   const t = fs.readFileSync(arq, 'utf8');
@@ -70,7 +70,7 @@ function cartaoHTML(c, n, total) {
   if (c.tipo === 'fecho') {
     return `<section class="c fecho">${rodape}<div class="in">
       <h2>${esc(c.titulo)}</h2><p class="sub">${esc(c.corpo)}</p>
-      <span class="botao">Diagnóstico gratuito &#8599;</span>
+      <span class="botao">Fazer o Raio-X &#8599;</span>
       <span class="link">${DIAG}</span></div></section>`;
   }
   return `<section class="c">${rodape}<div class="in">
