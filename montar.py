@@ -68,7 +68,7 @@ def corpo_html(txt):
             i += 1
             itens = [b.strip() for b in bloco if b.strip()]
             if tipo == "marcos":
-                li = "".join('<li><i>%02d</i><span>%s</span></li>' % (n + 1, em_linha(re.sub(r'^[-*]\s*', '', x)))
+                li = "".join('<li><i>%02d</i><span>%s</span></li>' % (n + 1, em_linha(re.sub(r'^[-*]\s+', '', x)))
                              for n, x in enumerate(itens))
                 saida.append('<ul class="lista-marco">%s</ul>' % li)
             else:
