@@ -15,6 +15,11 @@ Cada artigo e um .md em fonte/ com cabecalho de metadados:
     slug: meu-artigo
     capa: img/abertura/kC.webp     (opcional, relativo a raiz do site)
     fontes: Nome|url · Nome|url    (opcional, vira a lista de fontes no pe)
+    social_gancho: ...     (obrigatorio desde 19/12/2026: material para quem faz
+    social_cena: ...        os posts; nao aparece na pagina. Ver SOCIAL abaixo)
+    social_fato: ...
+    social_passo: ...
+    social_imagem: ...
     ---
     corpo em markdown
 
@@ -123,6 +128,12 @@ def corpo_html(txt):
     return "\n".join(saida)
 
 
+# Desde 19/12/2026 todo artigo carrega o resumo que a IA das redes sociais usa.
+# Fica so no cabecalho: o leitor do site nao ve. Artigo antigo nao precisa ter.
+SOCIAL       = ("social_gancho", "social_cena", "social_fato", "social_passo", "social_imagem")
+SOCIAL_DESDE = "2026-12-19"
+
+
 def ler(caminho):
     t = io.open(caminho, encoding="utf-8").read()
     m = re.match(r'^---\s*\n(.*?)\n---\s*\n(.*)$', t, re.S)
@@ -136,6 +147,11 @@ def ler(caminho):
     for campo in ("titulo", "resumo", "secao", "data", "slug"):
         if not meta.get(campo):
             sys.exit("ERRO: %s sem '%s'" % (os.path.basename(caminho), campo))
+    if max(meta["data"], meta.get("atualizado", "")) >= SOCIAL_DESDE:
+        falta = [c for c in SOCIAL + ("fontes",) if not meta.get(c)]
+        if falta:
+            sys.exit("ERRO: %s sem %s. Sem fonte, cena e passo o artigo nao publica."
+                     % (os.path.basename(caminho), ", ".join(falta)))
     # 'atualizado' e opcional: a data em que o texto foi revisado. Serve para o
     # dateModified e para o lastmod do sitemap, que e o sinal que faz o Google
     # voltar numa pagina que ele ja conhece. Sem ele, reescrever um artigo antigo
@@ -423,10 +439,9 @@ def montar_indice(metas):
 
     conteudo = '''<header class="capa-blog"><div class="w">
   <p class="olho">Blog da Scale Sales</p>
-  <h1>O que est&aacute; acontecendo na IA, lido por quem opera vendas.</h1>
-  <p class="resumo" style="max-width:62ch">Todo dia a gente acompanha o que mudou no mundo da intelig&ecirc;ncia
-  artificial e escreve o que isso significa, na pr&aacute;tica, para a opera&ccedil;&atilde;o comercial de uma
-  empresa brasileira. Sem hype e sem futurologia.</p>
+  <h1>O que est&aacute; acontecendo na IA e como usar na sua empresa.</h1>
+  <p class="resumo" style="max-width:62ch">Lan&ccedil;amentos, ideias e passo a passo, explicados para quem tem
+  empresa. O que &eacute;, para que serve e o que d&aacute; para fazer hoje.</p>
 </div></header>
 <div class="w"><div class="grade">{cartoes}</div>{convite}<div style="height:60px"></div></div>'''.format(
         cartoes=cartoes, convite=CONVITE.format(diag=DIAG))
@@ -445,7 +460,7 @@ def montar_indice(metas):
     htm = pagina(titulo_tag="Blog da Scale Sales &middot; IA, vendas e opera&ccedil;&atilde;o comercial",
                  titulo="Blog da Scale Sales",
                  resumo="Intelig&ecirc;ncia artificial, vendas e estrutura&ccedil;&atilde;o comercial, "
-                        "lidos por quem opera. Todo dia.",
+                        "lidos por quem opera.",
                  url=SITE + BASE + "/",
                  ogimg=SITE + ASSET + "/img/og-scale-escuderia.jpg",
                  ld=ld, conteudo=conteudo, ogtipo="website")
