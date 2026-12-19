@@ -29,7 +29,7 @@ Repare no escopo: conta, crédito, cartões e seguros no **mesmo** ambiente. O b
 Quando a conversa é fragmentada, o cliente não sente tecnologia ruim. Ele sente descaso.
 
 > Em vinte anos, nunca entrei numa empresa que não tivesse ferramenta. Entrei em muitas que não tinham operação.
-> -- Alberto Castilo, fundador da Scale Sales
+> -- Beto Monteiro, fundador da Scale Sales
 
 ## 2. O humano continua no fim da linha, e isso é desenho, não concessão
 
