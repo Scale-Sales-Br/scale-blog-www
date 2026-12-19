@@ -33,7 +33,7 @@ Vale começar pelo que costumam vender com esse nome.
 A ordem importa. Treinar gente para operar um processo que não existe é ensinar a improvisar melhor. E planejar uma meta agressiva sem estrutura é combinar um resultado com quem não tem como entregá-lo.
 
 > Em vinte anos, nunca entrei numa empresa que não tivesse ferramenta. Entrei em muitas que não tinham operação.
-> -- Alberto Castilo, fundador da Scale Sales
+> -- Beto Monteiro, fundador da Scale Sales
 
 ## Quando fazer
 
