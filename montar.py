@@ -219,7 +219,7 @@ PAGINA = '''<!doctype html>
 <meta name="description" content="{resumo}">
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-<meta name="author" content="Alberto Castilo">
+<meta name="author" content="Beto Monteiro">
 <meta name="theme-color" content="#120727">
 <link rel="icon" href="{a}/img/favicon-scale.png" type="image/png">
 <meta property="og:type" content="{ogtipo}">
@@ -360,7 +360,7 @@ def montar_artigo(meta, todos=None):
              "inLanguage": "pt-BR", "image": ogimg,
              "articleSection": meta["secao"],
              "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-             "author": {"@type": "Person", "name": "Alberto Castilo",
+             "author": {"@type": "Person", "name": "Beto Monteiro",
                         "jobTitle": "Fundador e CEO da Scale Sales",
                         "url": SITE + "/"},
              "publisher": {"@type": "Organization", "name": "Scale Sales",
@@ -380,7 +380,7 @@ def montar_artigo(meta, todos=None):
   <p class="resumo">{resumo}</p>
   <div class="ficha">
     <img src="{a}/img/socios/beto.webp" alt="" width="40" height="40" loading="lazy">
-    <span><b>Alberto Castilo</b> &middot; fundador da Scale Sales</span>
+    <span><b>Beto Monteiro</b> &middot; fundador da Scale Sales</span>
     <span>&middot;</span><time datetime="{data}">{data_txt}</time>
     <span>&middot;</span><span>{min} min de leitura</span>
   </div>
@@ -392,8 +392,8 @@ def montar_artigo(meta, todos=None):
 {leia}
 {convite}
 <div class="autor">
-  <img src="{a}/img/socios/beto.webp" alt="Alberto Castilo" width="62" height="62" loading="lazy">
-  <div><b>Alberto Castilo</b><p>Fundador e CEO da Scale Sales. Vinte anos e mais de 120 opera&ccedil;&otilde;es
+  <img src="{a}/img/socios/beto.webp" alt="Beto Monteiro" width="62" height="62" loading="lazy">
+  <div><b>Beto Monteiro</b><p>Fundador e CEO da Scale Sales. Vinte anos e mais de 120 opera&ccedil;&otilde;es
   construindo a estrutura comercial que aumenta o resultado de quem j&aacute; vende.</p></div>
 </div>
 </div></article>'''.format(site=SITE, a=ASSET, b=BASE, secao=esc(meta["secao"]),

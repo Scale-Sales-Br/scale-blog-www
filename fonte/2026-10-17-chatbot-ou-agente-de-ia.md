@@ -20,7 +20,7 @@ A árvore de opções existe para filtrar quem chega e diminuir o número de ate
 E tem um detalhe cruel: o chatbot **sobe todos os indicadores errados**. Mensagens respondidas, sobe. Tempo de primeira resposta, despenca. Percentual de atendimentos sem humano, lindo. Os três melhoram inclusive quando o cliente sai furioso e compra do concorrente.
 
 > Quem vende ferramenta precisa que você acredite antes de comprar. A gente faz ao contrário: mede primeiro, mostra o número, e só então diz o que vai construir.
-> -- Alberto Castilo, fundador da Scale Sales
+> -- Beto Monteiro, fundador da Scale Sales
 
 ## A diferença em três situações
 
