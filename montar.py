@@ -256,6 +256,8 @@ gtag('config', 'G-CLJFJRE1CK');
 {conteudo}
 </main>
 {rodape}
+<!-- Botão do WhatsApp + contagem de contatos (mesmo arquivo da home e do WordPress) -->
+<script defer src="/scale-wa.js?v=1"></script>
 </body>
 </html>
 '''
