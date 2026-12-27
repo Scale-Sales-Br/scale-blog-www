@@ -166,6 +166,8 @@ Se você quiser testar a ideia antes de investir, dá para fazer sozinho:
 
 Se o número mexer com a regra valendo na raça, ele vai mexer muito mais quando a estrutura segurar a regra sem depender de ninguém lembrar.
 
+Se preferir que alguém monte e faça funcionar com o seu time, veja [como a Scale faz a estruturação comercial](/estruturacao-comercial/) ou comece pelo [Raio-X da sua empresa](/raio-x/), em 2 minutos e sem cadastro.
+
 ## Perguntas que sempre aparecem
 
 ### Estruturação comercial serve para empresa pequena?
