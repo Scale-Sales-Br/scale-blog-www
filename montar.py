@@ -431,8 +431,8 @@ def montar_indice(metas):
         "@context": "https://schema.org", "@type": "Blog",
         "@id": SITE + BASE + "/#blog", "name": "Blog da Scale Sales",
         "url": SITE + BASE + "/", "inLanguage": "pt-BR",
-        "description": "Inteligência artificial, vendas e estruturação comercial, "
-                       "lidos por quem opera.",
+        "description": "Blog da Scale Sales, aceleradora de vendas para empresas que querem "
+                       "vender mais: o que muda na IA e como usar na sua empresa.",
         "publisher": {"@type": "Organization", "name": "Scale Sales", "url": SITE + "/"},
         "blogPost": [{"@type": "BlogPosting", "headline": m["titulo"],
                       "url": "%s%s/%s/" % (SITE, BASE, m["slug"]),
@@ -440,7 +440,7 @@ def montar_indice(metas):
     }, ensure_ascii=False)
 
     conteudo = '''<header class="capa-blog"><div class="w">
-  <p class="olho">Blog da Scale Sales</p>
+  <p class="olho">Blog da Scale Sales, aceleradora de vendas para empresas que querem vender mais</p>
   <h1>O que est&aacute; acontecendo na IA e como usar na sua empresa.</h1>
   <p class="resumo" style="max-width:62ch">Lan&ccedil;amentos, ideias e passo a passo, explicados para quem tem
   empresa. O que &eacute;, para que serve e o que d&aacute; para fazer hoje.</p>
@@ -461,8 +461,8 @@ def montar_indice(metas):
 
     htm = pagina(titulo_tag="Blog da Scale Sales &middot; IA, vendas e opera&ccedil;&atilde;o comercial",
                  titulo="Blog da Scale Sales",
-                 resumo="Intelig&ecirc;ncia artificial, vendas e estrutura&ccedil;&atilde;o comercial, "
-                        "lidos por quem opera.",
+                 resumo="Blog da Scale Sales, aceleradora de vendas para empresas que querem vender mais: "
+                        "o que muda na IA e como usar na sua empresa.",
                  url=SITE + BASE + "/",
                  ogimg=SITE + ASSET + "/img/og-scale-escuderia.jpg",
                  ld=ld, conteudo=conteudo, ogtipo="website")
